@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="POSTULANTE_POSTULACION" directorySegmentName="seg_0" id="C230D5CC-D682-29A7-DA13-8C19BB28AC55">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:03:29 UTC</createdTime>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<engineerTo>
+<item key="2D351CF3-9FF2-6C4A-46A0-DE8F87BD8142" value="true"/>
+</engineerTo>
+<sourcePk>6D4F6639-3B9B-3381-AE23-80940CCED7B8</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>Realiiza una</nameOnSource>
+<nameOnTarget>Es realizada por</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>13603AF9-FA34-A71C-48B9-FA5B3F661C62</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>3A0B0E8D-5DD3-8654-9542-A477002746D3</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

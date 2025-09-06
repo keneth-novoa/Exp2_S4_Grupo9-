@@ -1,0 +1,71 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="06294338-8BF1-1925-5316-29FF1CEFB836" name="VISA">
+<createdBy>there</createdBy>
+<createdTime>2025-09-03 23:47:14 UTC</createdTime>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<engineerTo>
+<item key="2D351CF3-9FF2-6C4A-46A0-DE8F87BD8142" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="idVisa" id="330157ED-D5F8-D0BE-259F-60FF50E5CCD4">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 00:20:54 UTC</createdTime>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<engineerTo>
+<item key="2D351CF3-9FF2-6C4A-46A0-DE8F87BD8142" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nivelIdioma" id="023DCC8F-F1D5-63A8-606F-A11A45EF0812">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 00:22:47 UTC</createdTime>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<engineerTo>
+<item key="2D351CF3-9FF2-6C4A-46A0-DE8F87BD8142" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fechaVisa" id="35812C53-8F6F-EEA3-B0B2-F1A23116CA9C">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 00:23:34 UTC</createdTime>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<engineerTo>
+<item key="2D351CF3-9FF2-6C4A-46A0-DE8F87BD8142" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="7F180796-2246-61EE-086A-0EB26FF71B52" name="VISA PK">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 00:22:45 UTC</createdTime>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<engineerTo>
+<item key="2D351CF3-9FF2-6C4A-46A0-DE8F87BD8142" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>330157ED-D5F8-D0BE-259F-60FF50E5CCD4</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

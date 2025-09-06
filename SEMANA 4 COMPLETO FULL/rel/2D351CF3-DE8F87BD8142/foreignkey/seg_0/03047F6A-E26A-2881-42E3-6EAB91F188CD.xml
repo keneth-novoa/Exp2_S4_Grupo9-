@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="03047F6A-E26A-2881-42E3-6EAB91F188CD" containerWithKeyObject="5D0EF82B-92E7-6CC1-4DEA-34364E00C5C3" localFKIndex="EA28E47E-4DBB-A125-D7AA-E3AF694FE16E" name="POSTULANTE_PROFECION_POSTULANTE_FK">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<generatorID>3679260B-3CC1-4A7A-702B-2D48B4112129</generatorID>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<referredTableLongName>POSTULANTE</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>14DB539C-4956-7C2F-6EFD-3CF18E60F715</referredTableID>
+<keyObject>30E20B71-D61E-4BB2-A52C-3AAA0B4CF431</keyObject>
+<referredKeyID>30E20B71-D61E-4BB2-A52C-3AAA0B4CF431</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>folioPostulante</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="2C0501B5-BBE5-5E71-8CEA-C98CA2A5F6CE" containerWithKeyObject="1349BFA6-BDB3-A712-F305-27A71CA7D3C9" localFKIndex="F3B90CEB-BF5E-835B-96A5-D62034074B9E" name="PAIS_EXTRANJERO_FK">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<generatorID>F9701BF9-C7A6-5658-E13F-BC9E9944B13C</generatorID>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<referredTableLongName>EXTRANJERO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>60F47EAB-7DF4-A84C-ABCA-35567119D7E6</referredTableID>
+<keyObject>305E5468-982F-06B8-6D1A-B1CA5327A6C5</keyObject>
+<referredKeyID>305E5468-982F-06B8-6D1A-B1CA5327A6C5</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>folioPostulante</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

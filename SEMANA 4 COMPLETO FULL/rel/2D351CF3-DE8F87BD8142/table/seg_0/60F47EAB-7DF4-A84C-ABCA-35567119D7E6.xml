@@ -1,0 +1,100 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="60F47EAB-7DF4-A84C-ABCA-35567119D7E6" name="EXTRANJERO">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<generatorID>3E029660-F72C-95C5-2065-0307C08494A3</generatorID>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="folioPostulante" id="9DFD150B-35EB-D1AA-A4C4-8D8F5CFA64D3">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<generatorID>9D01CD3A-EFAB-531A-298F-9EFBD501D46A</generatorID>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>40 CHAR</dataTypeSize>
+<ownDataTypeParameters>40 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="08A511A4-1B5A-6F6F-CC0D-91C6717846BA" referredColumn="04300D82-0203-C565-207C-C8A75E6F3B98"/>
+</associations>
+</Column>
+<Column name="estadiaChile" id="3BA56237-C1A3-C921-1D43-2E159E4FA01E">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<generatorID>B133A056-6F9B-307C-ED16-C8CDA0E0FBC5</generatorID>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PAIS_PAIS_ID" id="69996BE3-6895-D7C0-8BB7-B828910F749E">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="06468D3C-BACB-6815-377F-E1A2248147F9" referredColumn="8CFF1379-F7CB-E1AE-7482-6E202CF19313"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="305E5468-982F-06B8-6D1A-B1CA5327A6C5" name="EXTRANJERO_PK">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<generatorID>6D4F6639-3B9B-3381-AE23-80940CCED7B8</generatorID>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9DFD150B-35EB-D1AA-A4C4-8D8F5CFA64D3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B28BEAB9-702D-C61E-205C-C3FC188539D9" name="EXTRANJERO__IDX">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>F9701BF9-C7A6-5658-E13F-BC9E9944B13C</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="69996BE3-6895-D7C0-8BB7-B828910F749E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A650FDE4-D57B-8668-5EF9-CFD3CEF96A19" name="EXTRANJERO_POSTULANTE_FK">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<generatorID>AD9DC7A8-0CFC-8048-7C9F-367DB521898B</generatorID>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9DFD150B-35EB-D1AA-A4C4-8D8F5CFA64D3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="16864F6A-FC1C-EEBE-6C5B-BAEA0B152357" name="EXTRANJERO_PAIS_FK">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<generatorID>F9701BF9-C7A6-5658-E13F-BC9E9944B13C</generatorID>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="69996BE3-6895-D7C0-8BB7-B828910F749E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

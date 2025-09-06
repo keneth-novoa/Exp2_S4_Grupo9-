@@ -1,0 +1,97 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="203943AF-EE38-0CCA-CDD8-65489C1B66F4" name="VISA">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<generatorID>06294338-8BF1-1925-5316-29FF1CEFB836</generatorID>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="idVisa" id="11DC53F3-FA9A-C080-964A-1574E80E09D6">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<generatorID>330157ED-D5F8-D0BE-259F-60FF50E5CCD4</generatorID>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nivelIdioma" id="CA39A424-EFD7-DD76-30DA-AE77BCE36B65">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<generatorID>023DCC8F-F1D5-63A8-606F-A11A45EF0812</generatorID>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fechaVisa" id="8965E30C-5977-B588-F061-746F6391A4A8">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<generatorID>35812C53-8F6F-EEA3-B0B2-F1A23116CA9C</generatorID>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="POSTULACION_POSTULACION_ID" id="29F0CC1A-5264-1389-7A66-A965D64220D5">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="8DDA4D7F-9A0B-C3F9-4372-0347CEF1F636" referredColumn="AD950727-8E62-33A5-CBDA-E19855EC69EE"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="3E97A99B-7CF2-8D9E-B1E9-3A16133C9BD4" name="VISA_PK">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<generatorID>7F180796-2246-61EE-086A-0EB26FF71B52</generatorID>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="11DC53F3-FA9A-C080-964A-1574E80E09D6"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="0507B203-CE98-CE14-5E14-75966C4CCDC7" name="VISA__IDX">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>7EFDE086-CFCB-36DB-F2A1-3B1A7670B73D</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="29F0CC1A-5264-1389-7A66-A965D64220D5"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="BF4D0FF8-EB42-F118-9B95-97171B676BBC" name="VISA_POSTULACION_FK">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<generatorID>7EFDE086-CFCB-36DB-F2A1-3B1A7670B73D</generatorID>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="29F0CC1A-5264-1389-7A66-A965D64220D5"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

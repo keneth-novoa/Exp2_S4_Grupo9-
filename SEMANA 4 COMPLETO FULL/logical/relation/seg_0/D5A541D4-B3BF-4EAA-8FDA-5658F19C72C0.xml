@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="POSTULACION_EMPRESA" directorySegmentName="seg_0" id="D5A541D4-B3BF-4EAA-8FDA-5658F19C72C0">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:06:22 UTC</createdTime>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<engineerTo>
+<item key="2D351CF3-9FF2-6C4A-46A0-DE8F87BD8142" value="true"/>
+</engineerTo>
+<sourcePk>3DBEF219-A41A-7DE3-F46B-B7B9D11B4586</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>Recibe</nameOnSource>
+<nameOnTarget>Pertenece a</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>41E13342-D9CA-6944-9428-F1AB701D190F</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>3A0B0E8D-5DD3-8654-9542-A477002746D3</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

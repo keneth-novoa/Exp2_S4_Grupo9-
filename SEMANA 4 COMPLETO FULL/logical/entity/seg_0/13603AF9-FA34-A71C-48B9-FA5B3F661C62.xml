@@ -1,0 +1,188 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="13603AF9-FA34-A71C-48B9-FA5B3F661C62" name="POSTULANTE">
+<createdBy>there</createdBy>
+<createdTime>2025-09-03 23:46:38 UTC</createdTime>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<engineerTo>
+<item key="2D351CF3-9FF2-6C4A-46A0-DE8F87BD8142" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="folioPostulante" id="9D01CD3A-EFAB-531A-298F-9EFBD501D46A">
+<createdBy>there</createdBy>
+<createdTime>2025-09-03 23:56:55 UTC</createdTime>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<engineerTo>
+<item key="2D351CF3-9FF2-6C4A-46A0-DE8F87BD8142" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>40 CHAR</dataTypeSize>
+<ownDataTypeParameters>40 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombres" id="4FF2CA41-4FBE-77B1-82AA-88D367891DF3">
+<createdBy>there</createdBy>
+<createdTime>2025-09-03 23:57:27 UTC</createdTime>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<engineerTo>
+<item key="2D351CF3-9FF2-6C4A-46A0-DE8F87BD8142" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>80 CHAR</dataTypeSize>
+<ownDataTypeParameters>80 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="apellidoPat" id="BE911C3D-5463-66F8-4FDA-6CC9D59D4305">
+<createdBy>there</createdBy>
+<createdTime>2025-09-03 23:57:58 UTC</createdTime>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<engineerTo>
+<item key="2D351CF3-9FF2-6C4A-46A0-DE8F87BD8142" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>90 CHAR</dataTypeSize>
+<ownDataTypeParameters>90 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="apellidoMat" id="4D09719E-53EF-DCE4-A5D1-F33340E0B3C1">
+<createdBy>there</createdBy>
+<createdTime>2025-09-03 23:58:27 UTC</createdTime>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<engineerTo>
+<item key="2D351CF3-9FF2-6C4A-46A0-DE8F87BD8142" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>60 CHAR</dataTypeSize>
+<ownDataTypeParameters>60 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fechaNacimiento" id="3D281FD3-114B-CE4C-B4CC-5A609AEE8EA9">
+<createdBy>there</createdBy>
+<createdTime>2025-09-03 23:58:54 UTC</createdTime>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<engineerTo>
+<item key="2D351CF3-9FF2-6C4A-46A0-DE8F87BD8142" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="genero" id="6A9A55B4-06E0-ECE8-CC6D-8900F6899204">
+<createdBy>there</createdBy>
+<createdTime>2025-09-03 23:59:17 UTC</createdTime>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<engineerTo>
+<item key="2D351CF3-9FF2-6C4A-46A0-DE8F87BD8142" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="estadoCivil" id="B862147F-BC18-D58C-4BA8-1684124CCEC0">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 00:03:52 UTC</createdTime>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<engineerTo>
+<item key="2D351CF3-9FF2-6C4A-46A0-DE8F87BD8142" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>60 CHAR</dataTypeSize>
+<ownDataTypeParameters>60 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="email" id="C6C0972C-7DD4-F347-DA5D-09B0A8C8FE04">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 00:04:38 UTC</createdTime>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<engineerTo>
+<item key="2D351CF3-9FF2-6C4A-46A0-DE8F87BD8142" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="direccion" id="C442E8A9-0D19-D9AD-741B-B2CC734FC731">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 00:04:56 UTC</createdTime>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<engineerTo>
+<item key="2D351CF3-9FF2-6C4A-46A0-DE8F87BD8142" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>70 CHAR</dataTypeSize>
+<ownDataTypeParameters>70 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="gradoAcademico" id="1D703202-11A7-0A7E-9321-A0B33EF322F8">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 00:05:24 UTC</createdTime>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<engineerTo>
+<item key="2D351CF3-9FF2-6C4A-46A0-DE8F87BD8142" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>60 CHAR</dataTypeSize>
+<ownDataTypeParameters>60 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="rentaReq" id="A8535A96-53BF-A5BE-756C-B75CFBB4959B">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 00:06:07 UTC</createdTime>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<engineerTo>
+<item key="2D351CF3-9FF2-6C4A-46A0-DE8F87BD8142" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="sitioWeb" id="2A9DEA30-D85B-1545-EAAA-967D94CA264F">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 00:05:46 UTC</createdTime>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<engineerTo>
+<item key="2D351CF3-9FF2-6C4A-46A0-DE8F87BD8142" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>80 CHAR</dataTypeSize>
+<ownDataTypeParameters>80 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="6D4F6639-3B9B-3381-AE23-80940CCED7B8" name="POSTULANTE PK">
+<createdBy>there</createdBy>
+<createdTime>2025-09-03 23:57:23 UTC</createdTime>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<engineerTo>
+<item key="2D351CF3-9FF2-6C4A-46A0-DE8F87BD8142" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>9D01CD3A-EFAB-531A-298F-9EFBD501D46A</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

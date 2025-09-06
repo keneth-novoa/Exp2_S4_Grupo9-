@@ -1,0 +1,22 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="PAIS_EXTRAJERO" directorySegmentName="seg_0" id="F9701BF9-C7A6-5658-E13F-BC9E9944B13C">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:14:11 UTC</createdTime>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<engineerTo>
+<item key="2D351CF3-9FF2-6C4A-46A0-DE8F87BD8142" value="true"/>
+</engineerTo>
+<sourcePk>A30BCC18-A505-81FD-FAEC-C8EB64A3F555</sourcePk>
+<targetPk>6D4F6639-3B9B-3381-AE23-80940CCED7B8</targetPk>
+<identifying>false</identifying>
+<nameOnSource>es origen de</nameOnSource>
+<nameOnTarget>Proviene de</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>74B5E0D8-08F8-8E99-0778-D5F2AA86488B</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>3E029660-F72C-95C5-2065-0307C08494A3</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

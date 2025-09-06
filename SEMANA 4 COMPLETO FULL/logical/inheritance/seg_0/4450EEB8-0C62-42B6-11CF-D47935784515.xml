@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<InheritanceRelation class="oracle.dbtools.crest.model.design.logical.InheritanceRelation" name="Hierarchy_2" directorySegmentName="seg_0" id="4450EEB8-0C62-42B6-11CF-D47935784515">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 00:07:21 UTC</createdTime>
+<ownerDesignName>SEMANA 4 CASI COMPLETO</ownerDesignName>
+<engineerTo>
+<item key="2D351CF3-9FF2-6C4A-46A0-DE8F87BD8142" value="true"/>
+</engineerTo>
+<identifying>false</identifying>
+<nameOnSource>Super Type</nameOnSource>
+<nameOnTarget>Sub Type</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceEntity>13603AF9-FA34-A71C-48B9-FA5B3F661C62</sourceEntity>
+<targetEntity>4E140B0B-F48A-7015-5F78-C90E4E867A56</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</InheritanceRelation>

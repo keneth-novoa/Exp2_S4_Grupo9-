@@ -1,0 +1,163 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="75C942AE-E9A7-77CF-883B-DBE0E3B4AC51" name="POSTULACION">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<generatorID>3A0B0E8D-5DD3-8654-9542-A477002746D3</generatorID>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="idPostulacion" id="F523011C-7ED1-1CDA-28B6-4822B445DD5C">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<generatorID>2869769E-6864-45BD-63A4-13A2A2F7658D</generatorID>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>60 CHAR</dataTypeSize>
+<ownDataTypeParameters>60 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fechaPostulacion" id="0B71AC08-4B91-28C1-4BE0-86B900346CA2">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<generatorID>FEBF5B8B-99C6-30B0-B25B-A475461F8383</generatorID>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="folioPostulante" id="D0870A21-8A31-C408-E620-BABF56911434">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<generatorID>E7BC4ABD-F01E-25A4-7FCF-91E45C505229</generatorID>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>40 CHAR</dataTypeSize>
+<ownDataTypeParameters>40 CHAR,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="4F05179C-B062-0AF2-56DB-DDA1210BCF18" referredColumn="04300D82-0203-C565-207C-C8A75E6F3B98"/>
+</associations>
+</Column>
+<Column name="idEmpresa" id="C3F51BD4-B7B6-6E99-419C-A0DF81E54A8D">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<generatorID>E8A4D4D9-F5CE-5BC7-520E-41C6AF8042D7</generatorID>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="EB8EEFF4-F1B0-8B36-3D60-29101077BAE7" referredColumn="71262FE2-8DD9-4E45-BC4D-7335ECA7EBE1"/>
+</associations>
+</Column>
+<Column name="idVisa" id="F789FA67-236D-645A-EB67-2BE82A5CD4A7">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<generatorID>2746CBEA-AA73-2941-CC8E-8B5F6FDCCE49</generatorID>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="32062D34-4897-788D-3985-B5E27D9AD100" referredColumn="11DC53F3-FA9A-C080-964A-1574E80E09D6"/>
+</associations>
+</Column>
+<Column name="POSTULACION_ID" id="AD950727-8E62-33A5-CBDA-E19855EC69EE">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<isSurrogateColumn>true</isSurrogateColumn>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="624B2BD2-1923-ED83-69A3-CC95E957D9E2" name="POSTULACION_PK">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<indexColumnUsage>
+<colUsage columnID="AD950727-8E62-33A5-CBDA-E19855EC69EE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D6466F99-2C0A-02DF-9EAD-43D059E44312" name="POSTULACION__IDX">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>7EFDE086-CFCB-36DB-F2A1-3B1A7670B73D</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="F789FA67-236D-645A-EB67-2BE82A5CD4A7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="0F360CFC-C9BF-764A-32F0-DD5C100FE3C6" name="POSTULACION__IDXv1">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>C230D5CC-D682-29A7-DA13-8C19BB28AC55</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="D0870A21-8A31-C408-E620-BABF56911434"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1BC3B030-7370-0838-3999-813B9D56E9E6" name="POSTULACION_EMPRESA_FK">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<generatorID>D5A541D4-B3BF-4EAA-8FDA-5658F19C72C0</generatorID>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C3F51BD4-B7B6-6E99-419C-A0DF81E54A8D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A27C1C5E-7608-AB34-8F7C-9BEBD36DF87D" name="POSTULACION_VISA_FK">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<generatorID>7EFDE086-CFCB-36DB-F2A1-3B1A7670B73D</generatorID>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F789FA67-236D-645A-EB67-2BE82A5CD4A7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C1F05FCD-8594-40CD-99F3-1F25365DFFBF" name="POSTULACION_POSTULANTE_FK">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<generatorID>C230D5CC-D682-29A7-DA13-8C19BB28AC55</generatorID>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D0870A21-8A31-C408-E620-BABF56911434"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

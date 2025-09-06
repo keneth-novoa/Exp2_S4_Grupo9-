@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="F3CDD4D1-1551-12B2-46DF-B1A4839B59E0" containerWithKeyObject="DD6AA732-220B-81B7-5C5C-206759AE4A41" localFKIndex="D76059D7-5842-58DB-3381-D636BE75F649" name="EMPRESA_PAIS_FK">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<generatorID>F905EB26-7784-404C-6199-036703EE386E</generatorID>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<referredTableLongName>PAIS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>1349BFA6-BDB3-A712-F305-27A71CA7D3C9</referredTableID>
+<keyObject>BC8B593A-8D87-FADA-5ACC-A8F1BAAE37CD</keyObject>
+<referredKeyID>BC8B593A-8D87-FADA-5ACC-A8F1BAAE37CD</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>PAIS_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

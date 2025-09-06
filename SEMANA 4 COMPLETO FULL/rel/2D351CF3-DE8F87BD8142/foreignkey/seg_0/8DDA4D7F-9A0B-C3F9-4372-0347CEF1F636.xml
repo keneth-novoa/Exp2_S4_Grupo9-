@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="8DDA4D7F-9A0B-C3F9-4372-0347CEF1F636" containerWithKeyObject="203943AF-EE38-0CCA-CDD8-65489C1B66F4" localFKIndex="BF4D0FF8-EB42-F118-9B95-97171B676BBC" name="VISA_POSTULACION_FK">
+<createdBy>there</createdBy>
+<createdTime>2025-09-04 01:31:38 UTC</createdTime>
+<generatorID>7EFDE086-CFCB-36DB-F2A1-3B1A7670B73D</generatorID>
+<ownerDesignName>SEMANA 4 COMPLETO FULL</ownerDesignName>
+<referredTableLongName>POSTULACION</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>75C942AE-E9A7-77CF-883B-DBE0E3B4AC51</referredTableID>
+<keyObject>624B2BD2-1923-ED83-69A3-CC95E957D9E2</keyObject>
+<referredKeyID>624B2BD2-1923-ED83-69A3-CC95E957D9E2</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>POSTULACION_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>
